@@ -1,2 +1,2 @@
 # learn-github
-This repository if for learning Github
+This repository is to get started with Github. 
